@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valentine Wish</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- Background floating hearts -->
+    <div class="bg-hearts" aria-hidden="true">
+        <span class="bg-heart bh-1">💗</span>
+        <span class="bg-heart bh-2">💕</span>
+        <span class="bg-heart bh-3">🌸</span>
+        <span class="bg-heart bh-4">💖</span>
+        <span class="bg-heart bh-5">✨</span>
+        <span class="bg-heart bh-6">🌷</span>
+        <span class="bg-heart bh-7">💗</span>
+    </div>
+
+    <main class="page-shell">
+        <section class="card glow-card">
+            <!-- Corner sparks -->
+            <div class="spark spark-one"></div>
+            <div class="spark spark-two"></div>
+            <div class="spark spark-three"></div>
+
+            <!-- Top seal -->
+            <div class="card-seal" aria-hidden="true">💌</div>
+
+            <p class="eyebrow">a little note, just for you</p>
+
+            <p class="q-pre">My love…</p>
+            <h1>Will you be<br>my Valentine?</h1>
+
+            <!-- Orbiting heart stage -->
+            <div class="heart-stage" aria-hidden="true">
+                <div class="orbit-ring"></div>
+                <div class="heart-center">💗</div>
+                <div class="orbit-item oi-1">💕</div>
+                <div class="orbit-item oi-2">✨</div>
+                <div class="orbit-item oi-3">🌸</div>
+            </div>
+
+            <p class="subtitle">
+                Tap <strong>Yes</strong> to unlock something beautiful —<br>
+                or dare to tap <strong>No</strong>…
+            </p>
+
+            <div class="button-row">
+                <button id="yesBtn" class="btn btn-yes">Yes, always 💌</button>
+                <button id="noBtn" class="btn btn-no">No way</button>
+            </div>
+
+            <p id="messageBox" class="message-box" aria-live="polite">Try hovering the "No" button… 👀</p>
+        </section>
+    </main>
+
+    <!-- Reveal overlay -->
+    <section id="revealScreen" class="reveal-screen" aria-live="polite">
+
+        <!-- Stage 1: Opening loader -->
+        <div id="openingStage" class="opening-stage">
+            <div class="opening-heart">💖</div>
+            <p class="opening-label">Opening your surprise…</p>
+            <div class="opening-dots"><span></span><span></span><span></span></div>
+        </div>
+
+        <!-- Stage 2: Reveal card -->
+        <div id="revealCard" class="reveal-card">
+            <div id="confettiContainer" class="confetti-container" aria-hidden="true"></div>
+
+            <div class="r-float r-float-1" aria-hidden="true">💖</div>
+            <div class="r-float r-float-2" aria-hidden="true">💌</div>
+            <div class="r-float r-float-3" aria-hidden="true">🌷</div>
+            <div class="r-sparkle r-sparkle-a" aria-hidden="true">✦</div>
+            <div class="r-sparkle r-sparkle-b" aria-hidden="true">✧</div>
+            <div class="r-sparkle r-sparkle-c" aria-hidden="true">✦</div>
+
+            <span class="badge">✨ Made just for you ✨</span>
+
+            <div class="big-heart-wrap" aria-hidden="true">💖</div>
+
+            <h2 id="revealHeading" class="reveal-heading" aria-live="polite"></h2>
+
+            <div id="revealLines" class="reveal-lines"></div>
+
+            <!-- Curiosity CTA -->
+            <div id="curiosityWrap" class="curiosity-wrap">
+                <div class="curiosity-divider"><span>✦</span><span>✦</span><span>✦</span></div>
+                <p class="curiosity-tease">Psst… there's one more secret hiding just below</p>
+                <button id="moreBtn" class="btn btn-mystery">Reveal the secret 🔮</button>
+            </div>
+
+            <!-- Hidden secret message -->
+            <div id="secretMessage" class="secret-message">
+                <p class="secret-label">💌 The real secret</p>
+                <p class="secret-text">I've been rehearsing that "Yes" in my heart for the longest time. Every quiet star, every silly little wish — all of it was pointing right back to you. Happy Valentine's Day. I'm so glad you're mine. 💗</p>
+            </div>
+
+            <button id="backBtn" class="btn btn-back">← Back to start</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
